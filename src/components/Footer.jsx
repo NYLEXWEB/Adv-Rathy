@@ -1,10 +1,17 @@
 'use client';
 
 import React from 'react';
-import { Phone, Mail, MapPin, MessageSquare } from 'lucide-react';
+import { Phone, Mail, MapPin, MessageSquare, AlertTriangle } from 'lucide-react';
 
 export default function Footer() {
   const whatsappUrl = "https://wa.me/919745569225?text=Hello%20Adv.%20P.%20R.%20Rathy%2C%20I%20would%20like%20to%20make%20a%20legal%20enquiry.";
+
+  const handleOpenDisclaimer = (e) => {
+    e.preventDefault();
+    if (typeof window !== 'undefined') {
+      window.dispatchEvent(new CustomEvent('open-legal-disclaimer'));
+    }
+  };
 
   return (
     <footer className="bg-[#0D1110] text-white border-t border-[#6B7E74]/30 pt-16 pb-12 font-sans relative overflow-hidden">
@@ -89,13 +96,26 @@ export default function Footer() {
 
         </div>
 
-        {/* Structured Disclaimer Container Placeholder */}
-        <div id="legal-disclaimer-placeholder" className="hidden border-t border-[#6B7E74]/20 pt-6">
-          {/* Disclaimer text slot for future addition */}
+        {/* Structured Disclaimer Container */}
+        <div className="border-t border-[#6B7E74]/20 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#A3B2AA]">
+          <p className="max-w-2xl text-[11px] leading-relaxed text-[#A3B2AA]">
+            <span className="text-red-400 font-semibold inline-flex items-center gap-1 mr-1">
+              <AlertTriangle className="w-3 h-3 text-red-400 inline" />
+              Disclaimer:
+            </span>
+            This website is intended purely for legal awareness and educational purposes. This website does not constitute an advertisement or solicitation of professional work in compliance with the Bar Council of India Rules.
+          </p>
+          <button
+            type="button"
+            onClick={handleOpenDisclaimer}
+            className="text-[11px] font-semibold text-red-300 hover:text-white underline underline-offset-4 transition-colors whitespace-nowrap cursor-pointer shrink-0"
+          >
+            View Disclaimer Popup
+          </button>
         </div>
 
         {/* Bottom Copyright */}
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#8C9490]">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#8C9490] pt-2">
           <p>© {new Date().getFullYear()} Adv. P. R. Rathy (B.A., LL.B.). All rights reserved.</p>
           <p className="font-cormorant italic text-[#6B7E74] text-xs">Advocate &amp; Notary — Sultan Bathery, Wayanad</p>
         </div>

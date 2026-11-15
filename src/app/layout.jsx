@@ -1,4 +1,5 @@
 import './globals.css';
+import DisclaimerModal from '../components/DisclaimerModal';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.adv-p-r-rathy.in';
 
@@ -118,6 +119,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="bg-[#F8F6F0] text-[#111615] antialiased selection:bg-[#6B7E74] selection:text-white">
+        <DisclaimerModal />
         {children}
       </body>
     </html>
