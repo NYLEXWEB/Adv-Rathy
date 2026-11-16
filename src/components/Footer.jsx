@@ -119,7 +119,6 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} Adv. P. R. Rathy (B.A., LL.B.). All rights reserved.</p>
           <p className="font-cormorant italic text-[#6B7E74] text-xs">Advocate &amp; Notary — Sultan Bathery, Wayanad</p>
         </div>
-
       </div>
     </footer>
   );
