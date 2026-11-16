@@ -96,7 +96,7 @@ export default function DisclaimerModal() {
                   Disclaimer:
                 </span>
                 <p className="text-red-950 font-medium leading-relaxed">
-                  This website is intended purely for legal awareness and educational purposes. This website does not constitute an advertisement or solicitation of professional work by an advocate and is in compliance with the Bar Council of India Rules.
+                  This website does not constitute an advertisement or solicitation of professional work by an advocate and is in compliance with the Bar Council of India Rules.
                 </p>
               </div>
             </div>
