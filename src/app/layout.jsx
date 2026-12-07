@@ -45,7 +45,7 @@ export default function RootLayout({ children }) {
     "@type": ["LegalService", "Notary"],
     "@id": `${siteUrl}/#legal-service`,
     "name": "Adv. P. R. Rathy | Notary Public & Advocate Sultan Bathery",
-    "image": `${siteUrl}/advocate-notary-pr-rathy-wayanad.webp`,
+    "image": `${siteUrl}/advocate-notary-pr-rathy-wayanad.png`,
     "logo": `${siteUrl}/advocate-notary-logo.png`,
     "telephone": "+919745569225",
     "email": "advpraarathy123@gmail.com",

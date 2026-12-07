@@ -24,7 +24,7 @@ export default function AboutContactSplit() {
                 <div className="relative shrink-0">
                   <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full border-2 border-[#6B7E74] p-1 bg-[#FAF8F3] shadow-md">
                     <img
-                      src="/advocate-notary-pr-rathy-wayanad.webp"
+                      src="/advocate-notary-pr-rathy-wayanad.png"
                       alt="Adv. P. R. Rathy - Advocate and Notary Public in Wayanad, Kerala"
                       className="w-full h-full rounded-full object-cover"
                       width={128}
