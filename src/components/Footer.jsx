@@ -103,7 +103,7 @@ export default function Footer() {
               <AlertTriangle className="w-3 h-3 text-red-400 inline" />
               Disclaimer:
             </span>
-            This website is intended purely for legal awareness and educational purposes. This website does not constitute an advertisement or solicitation of professional work in compliance with the Bar Council of India Rules.
+            This website does not constitute an advertisement or solicitation of professional work in compliance with the Bar Council of India Rules.
           </p>
           <button
             type="button"
