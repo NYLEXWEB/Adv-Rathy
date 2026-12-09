@@ -96,23 +96,7 @@ export default function Footer() {
 
         </div>
 
-        {/* Structured Disclaimer Container */}
-        <div className="border-t border-[#6B7E74]/20 pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#A3B2AA]">
-          <p className="max-w-2xl text-[11px] leading-relaxed text-[#A3B2AA]">
-            <span className="text-red-400 font-semibold inline-flex items-center gap-1 mr-1">
-              <AlertTriangle className="w-3 h-3 text-red-400 inline" />
-              Disclaimer:
-            </span>
-            This website does not constitute an advertisement or solicitation of professional work in compliance with the Bar Council of India Rules.
-          </p>
-          <button
-            type="button"
-            onClick={handleOpenDisclaimer}
-            className="text-[11px] font-semibold text-red-300 hover:text-white underline underline-offset-4 transition-colors whitespace-nowrap cursor-pointer shrink-0"
-          >
-            View Disclaimer Popup
-          </button>
-        </div>
+     
 
         {/* Bottom Copyright */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-[#8C9490] pt-2">
